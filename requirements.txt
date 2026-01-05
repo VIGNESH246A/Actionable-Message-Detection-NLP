@@ -1,0 +1,19 @@
+# Core Data Handling
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+
+# NLP Libraries
+nltk
+spacy
+gensim
+
+# Deep Learning
+tensorflow
+keras
+
+# Visualization
+matplotlib
+seaborn
